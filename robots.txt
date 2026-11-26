@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /node_modules/
+Disallow: /404.html
+
+Sitemap: https://osoolmove.com/sitemap.xml
