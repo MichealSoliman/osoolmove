@@ -1,3 +1,5 @@
 # Netlify / Cloudflare Pages
 https://www.osoolmove.com/* https://osoolmove.com/:splat 301!
 /services/* /:splat 301
+/blog/best-neighborhoods-to-live-riyadh/ /areas/ 301
+/blog/best-neighborhoods-to-live-riyadh /areas/ 301

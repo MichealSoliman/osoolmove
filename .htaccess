@@ -18,6 +18,9 @@ ErrorDocument 404 /404.html
   RewriteCond %{HTTP_HOST} ^www\.osoolmove\.com$ [NC]
   RewriteRule ^ https://osoolmove.com%{REQUEST_URI} [L,R=301]
 
+  # 2.1) صفحات محذوفة: تحويل قوتها إلى صفحة الخدمة الأقرب
+  RewriteRule ^blog/best-neighborhoods-to-live-riyadh/?$ /areas/ [L,R=301]
+
   # 3) تحويل روابط مجلد /services/ القديم (المحذوف) إلى الروابط الصحيحة
   RewriteRule ^services/(.+)$ /$1 [L,R=301]
 
