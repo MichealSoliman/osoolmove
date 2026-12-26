@@ -9,3 +9,6 @@ desktop.ini
 # ملفات المحررات
 .vscode/
 .idea/
+
+# صور واتساب الخام (لا تُرفع قبل المراجعة)
+assets/images/WhatsApp Image*
